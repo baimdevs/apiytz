@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAIM STORE - Status Layanan</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            margin: 0;
+            padding: 0;
+            color: #fff;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+        .status-container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+        .status-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 18px;
+        }
+        .status-text {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+        .ok {
+            background-color: #4caf50;
+        }
+        .error {
+            background-color: #e53935;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.7; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .note {
+            margin-top: 20px;
+            background: rgba(255, 193, 7, 0.2);
+            padding: 12px;
+            border-left: 5px solid #ffc107;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+        .contact {
+            text-align: center;
+            margin-top: 25px;
+        }
+        .contact a {
+            display: inline-block;
+            background: #1877f2;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        .contact a:hover {
+            background: #145dbf;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BAIM STORE</h1>
+        <p>Status Layanan Terbaru</p>
+    </header>
+
+    <div class="status-container">
+        <div class="status-item">
+            <span class="status-text"><span class="dot ok"></span> BOT WHATSAPP</span>
+            <span>ACTIVE ✓</span>
+        </div>
+        <div class="status-item">
+            <span class="status-text"><span class="dot error"></span> WEBSITE</span>
+            <span>ERROR ×</span>
+        </div>
+        <div class="status-item">
+            <span class="status-text"><span class="dot error"></span> QRIS</span>
+            <span>ERROR ×</span>
+        </div>
+
+        <div class="note">
+            Mohon maaf atas ketidaknyamanan yang terjadi.<br>
+            Bot WhatsApp kami sempat mengalami gangguan selama <b>2 hari terakhir</b>.<br>
+            Terima kasih atas pengertiannya.
+        </div>
+
+        <div class="contact">
+            <a href="https://www.facebook.com/share/15B7zqfNmqQ/" target="_blank">📩 Hubungi Owner di Facebook</a>
+        </div>
+    </div>
+
+</body>
+</html>
